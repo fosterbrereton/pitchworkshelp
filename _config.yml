@@ -1,0 +1,14 @@
+title: PitchWorks Help
+description: Documentation for PitchWorks - iOS baseball pitch tracking and analysis
+theme: jekyll-theme-minimal
+baseurl: ""
+url: "https://fosterbrereton.github.io/pitchworkshelp"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Exclude from processing
+exclude:
+  - README.md
+  - LICENSE
