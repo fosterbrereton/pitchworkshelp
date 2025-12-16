@@ -5,7 +5,7 @@
 [00m
 [00m[00m# Swing Results and Outcomes Reference
 
-This reference describes all swing results and at-bat outcomes available in PitchWorks.
+This reference describes all swing results and at-bat outcomes available in Pitchworks.
 
 ## Result Categories
 
@@ -95,7 +95,7 @@ These can be recorded for any pitch, not just at-bat endings:
 
 ## Visual Indicators
 
-PitchWorks uses color coding for outcomes:
+Pitchworks uses color coding for outcomes:
 
 | Color | Meaning |
 |-------|---------|

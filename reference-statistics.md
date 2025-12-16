@@ -5,7 +5,7 @@
 [00m
 [00m[00m# Statistics Reference
 
-This reference defines all statistics calculated by PitchWorks.
+This reference defines all statistics calculated by Pitchworks.
 
 ## Pitch Count Statistics
 
@@ -123,7 +123,7 @@ Percentage of balls in play that were fly balls.
 
 ## Per Pitch Type Statistics
 
-For each pitch type (fastball, curveball, etc.), PitchWorks calculates:
+For each pitch type (fastball, curveball, etc.), Pitchworks calculates:
 
 | Statistic | Description |
 |-----------|-------------|
@@ -150,7 +150,7 @@ Percentage of pitches on the corners (zones 1, 3, 7, 9).
 
 ## Historical Statistics
 
-When historical data is available, PitchWorks shows:
+When historical data is available, Pitchworks shows:
 
 ### Career Totals
 Accumulated stats across all sessions.

@@ -5,7 +5,7 @@
 [00m
 [00m[00m# How to Annotate Pitches
 
-This guide explains how to record detailed information for each pitch in PitchWorks.
+This guide explains how to record detailed information for each pitch in Pitchworks.
 
 ## Why Annotate Pitches?
 
@@ -93,7 +93,7 @@ After selecting pitch type, another action sheet appears for the result:
 
 ## Marking New At-Bats
 
-PitchWorks auto-detects new at-bats (8+ second gap), but you can manually mark them:
+Pitchworks auto-detects new at-bats (8+ second gap), but you can manually mark them:
 
 1. Tap the pitch entry
 2. Toggle the **"At-Bat"** option

@@ -5,11 +5,11 @@
 [00m
 [00m[00m# Strike Zone Layout Reference
 
-This reference describes the strike zone grid used in PitchWorks.
+This reference describes the strike zone grid used in Pitchworks.
 
 ## Zone Overview
 
-PitchWorks uses a 17-zone system:
+Pitchworks uses a 17-zone system:
 - **9 strike zones** (inner grid)
 - **8 ball zones** (outer perimeter)
 
@@ -98,7 +98,7 @@ The Statistics screen shows placement charts that visualize where pitches landed
 
 ## Zone-Based Statistics
 
-PitchWorks calculates:
+Pitchworks calculates:
 - **Strike %**: Pitches in zones 1-9 ÷ total pitches
 - **Zone distribution**: Count per zone for heat maps
 - **Ball zone breakdown**: Which areas pitchers miss to

@@ -5,7 +5,7 @@
 [00m
 [00m[00m# Understanding Your Statistics
 
-This tutorial explains the statistics PitchWorks calculates and how to use them to improve pitching performance.
+This tutorial explains the statistics Pitchworks calculates and how to use them to improve pitching performance.
 
 ## Accessing Statistics
 
@@ -102,7 +102,7 @@ Use the statistics to analyze pitch selection:
 
 ## Historical Data
 
-PitchWorks stores historical data in its database. Over time, you can track:
+Pitchworks stores historical data in its database. Over time, you can track:
 - Velocity trends (is the pitcher getting stronger?)
 - Command improvement (is strike % increasing?)
 - Pitch development (is the new slider getting better?)
@@ -120,7 +120,7 @@ See [How to Export PDF Reports](howto-export-pdf.md) for detailed instructions.
 ## What's Next?
 
 - [Statistics Explained Reference](reference-statistics.md) - Detailed definitions of each statistic
-- [How PitchWorks Calculates Statistics](explanation-statistics.md) - Learn the formulas behind the numbers
+- [How Pitchworks Calculates Statistics](explanation-statistics.md) - Learn the formulas behind the numbers
 
 ---
 

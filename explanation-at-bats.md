@@ -5,7 +5,7 @@
 [00m
 [00m[00m# Understanding At-Bats and Plate Appearances
 
-This article explains how PitchWorks tracks at-bats and plate appearances, and why the distinction matters.
+This article explains how Pitchworks tracks at-bats and plate appearances, and why the distinction matters.
 
 ## Why Track At-Bats?
 
@@ -52,11 +52,11 @@ Batting Average = Hits ÷ At-Bats
 
 If walks counted as at-bats, a patient hitter who walks frequently would have a lower batting average despite being productive. The exclusion rewards plate discipline.
 
-## How PitchWorks Detects At-Bats
+## How Pitchworks Detects At-Bats
 
 ### Automatic Detection
 
-PitchWorks automatically marks a new at-bat when:
+Pitchworks automatically marks a new at-bat when:
 
 1. **Time Gap**: 8+ seconds between pitches (typical at-bat changeover)
 2. **Completing Events**: After recording an at-bat-ending result
@@ -144,7 +144,7 @@ However, pitchers with high strikeout rates often have higher pitches per at-bat
 
 ## Count Tracking
 
-### How PitchWorks Tracks the Count
+### How Pitchworks Tracks the Count
 
 The count is derived from recorded results:
 

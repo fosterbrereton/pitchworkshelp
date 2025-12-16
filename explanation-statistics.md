@@ -1,15 +1,15 @@
 [00m---
 [00mlayout: default
-[00mtitle: How PitchWorks Calculates Statistics
+[00mtitle: How Pitchworks Calculates Statistics
 [00m---
 [00m
-[00m[00m# How PitchWorks Calculates Statistics
+[00m[00m# How Pitchworks Calculates Statistics
 
-This article explains the methodology behind PitchWorks' statistical calculations.
+This article explains the methodology behind Pitchworks' statistical calculations.
 
 ## Philosophy
 
-PitchWorks aims to provide meaningful, actionable statistics that help pitchers and coaches improve performance. The calculations follow standard baseball conventions while adding granularity useful for pitch-by-pitch analysis.
+Pitchworks aims to provide meaningful, actionable statistics that help pitchers and coaches improve performance. The calculations follow standard baseball conventions while adding granularity useful for pitch-by-pitch analysis.
 
 ## Real-Time vs. Historical Statistics
 
@@ -31,7 +31,7 @@ Strike % = (Strikes ÷ Total Pitches) × 100
 
 ### What Counts as a Strike?
 
-PitchWorks counts a pitch as a strike when:
+Pitchworks counts a pitch as a strike when:
 
 1. **Called Strike**: Zone 1-9 + "Looking" result
 2. **Swinging Strike**: Any zone + "Swinging" result
@@ -83,7 +83,7 @@ Where:
 ## How At-Bats are Counted
 
 ### Automatic Detection
-PitchWorks automatically marks a new at-bat when:
+Pitchworks automatically marks a new at-bat when:
 - 8+ seconds pass between pitches
 - An at-bat ending event occurs (hit, out, walk, K)
 
@@ -167,10 +167,10 @@ Historical tracking helps smooth out session-to-session variance.
 
 ## Comparing to Official Statistics
 
-PitchWorks statistics align with standard baseball metrics but may differ slightly from official scorekeeping because:
+Pitchworks statistics align with standard baseball metrics but may differ slightly from official scorekeeping because:
 
-1. **Granularity**: PitchWorks tracks every pitch; official stats focus on at-bat outcomes
-2. **Zone judgment**: PitchWorks uses your zone selection; umpires make calls
-3. **Context**: PitchWorks doesn't account for earned/unearned runs, inherited runners, etc.
+1. **Granularity**: Pitchworks tracks every pitch; official stats focus on at-bat outcomes
+2. **Zone judgment**: Pitchworks uses your zone selection; umpires make calls
+3. **Context**: Pitchworks doesn't account for earned/unearned runs, inherited runners, etc.
 
-PitchWorks is optimized for pitcher development, not official record-keeping.
+Pitchworks is optimized for pitcher development, not official record-keeping.

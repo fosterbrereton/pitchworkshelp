@@ -5,7 +5,7 @@
 [00m
 [00m[00m# How to Manage Pitchers
 
-This guide covers adding, editing, removing, and organizing pitchers in PitchWorks.
+This guide covers adding, editing, removing, and organizing pitchers in Pitchworks.
 
 ## Accessing Pitcher Management
 

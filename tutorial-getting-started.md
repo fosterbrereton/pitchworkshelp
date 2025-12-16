@@ -1,20 +1,20 @@
 [00m---
 [00mlayout: default
-[00mtitle: Getting Started with PitchWorks
+[00mtitle: Getting Started with Pitchworks
 [00m---
 [00m
-[00m[00m# Getting Started with PitchWorks
+[00m[00m# Getting Started with Pitchworks
 
-This tutorial will walk you through setting up PitchWorks for the first time and familiarizing yourself with the main interface.
+This tutorial will walk you through setting up Pitchworks for the first time and familiarizing yourself with the main interface.
 
 ## What You'll Need
 
 - An iOS device running iOS 17.0 or later
-- PitchWorks installed from the App Store
+- Pitchworks installed from the App Store
 
 ## Step 1: Launch the App
 
-When you first open PitchWorks, you'll see the main pitching screen. This is where you'll spend most of your time during sessions.
+When you first open Pitchworks, you'll see the main pitching screen. This is where you'll spend most of your time during sessions.
 
 The main screen shows:
 - **Speed display** (top center) - Shows the last recorded pitch speed
@@ -85,4 +85,4 @@ Now that you're familiar with the basics, try these tutorials:
 
 ---
 
-**Tip:** PitchWorks automatically saves your data, so you never need to worry about losing your session.
+**Tip:** Pitchworks automatically saves your data, so you never need to worry about losing your session.

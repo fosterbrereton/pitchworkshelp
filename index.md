@@ -3,9 +3,9 @@ layout: default
 title: Home
 ---
 
-# PitchWorks Help
+# Pitchworks Help
 
-Welcome to the PitchWorks documentation! PitchWorks is an iOS app for baseball pitch tracking and analysis.
+Welcome to the Pitchworks documentation! Pitchworks is an iOS app for baseball pitch tracking and analysis.
 
 ## Documentation
 
@@ -13,7 +13,7 @@ Welcome to the PitchWorks documentation! PitchWorks is an iOS app for baseball p
 
 Step-by-step guides to get you started:
 
-- [Getting Started with PitchWorks](tutorial-getting-started.md)
+- [Getting Started with Pitchworks](tutorial-getting-started.md)
 - [Recording Your First Pitching Session](tutorial-first-session.md)
 - [Understanding Your Statistics](tutorial-statistics.md)
 
@@ -41,7 +41,7 @@ Detailed information about app features:
 
 Background and concepts:
 
-- [How PitchWorks Calculates Statistics](explanation-statistics.md)
+- [How Pitchworks Calculates Statistics](explanation-statistics.md)
 - [Understanding At-Bats and Plate Appearances](explanation-at-bats.md)
 - [Session Data and Storage](explanation-data-storage.md)
 
@@ -49,7 +49,7 @@ Background and concepts:
 
 ## Quick Start
 
-1. **Launch PitchWorks** and tap the gear icon to access Settings
+1. **Launch Pitchworks** and tap the gear icon to access Settings
 2. **Add pitchers** by tapping the "+" button in Settings
 3. **Select a pitcher** by double-tapping their name
 4. **Enter pitch speeds** by tapping the speed display

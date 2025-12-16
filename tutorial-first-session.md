@@ -10,11 +10,11 @@ This tutorial walks you through recording a complete pitching session, from setu
 ## Before You Begin
 
 Make sure you have:
-- At least one pitcher added to PitchWorks (see [Getting Started](tutorial-getting-started.md))
+- At least one pitcher added to Pitchworks (see [Getting Started](tutorial-getting-started.md))
 
 ## Step 1: Set Up Your Session
 
-1. Open PitchWorks
+1. Open Pitchworks
 2. Tap the **gear icon** to go to Settings
 3. Tap the **Session Name** field and give your session a meaningful name (e.g., "Practice 2024-01-15" or "Game vs Tigers")
 4. Double-tap on the pitcher who will throw first to make them active
@@ -61,7 +61,7 @@ After selecting pitch type, choose what happened:
 
 ## Step 4: Track the Count
 
-PitchWorks automatically tracks the ball-strike count based on your annotations:
+Pitchworks automatically tracks the ball-strike count based on your annotations:
 - Ball zones + "Looking" = Ball
 - Strike zones + "Looking" = Called strike
 - "Swinging" = Swinging strike
@@ -71,7 +71,7 @@ The count resets after walks (4 balls), strikeouts (3 strikes), or hits/outs.
 
 ## Step 5: Mark New At-Bats
 
-PitchWorks automatically detects new at-bats when there's an 8+ second gap between pitches. However, you can manually mark a new at-bat:
+Pitchworks automatically detects new at-bats when there's an 8+ second gap between pitches. However, you can manually mark a new at-bat:
 
 1. Tap a pitch in the history
 2. Toggle the **"At-Bat"** option

@@ -5,11 +5,11 @@
 [00m
 [00m[00m# Session Data and Storage
 
-This article explains how PitchWorks stores your data and what that means for data management.
+This article explains how Pitchworks stores your data and what that means for data management.
 
 ## Data Storage Overview
 
-PitchWorks uses a local database to store all your pitching data directly on your iOS device. This ensures:
+Pitchworks uses a local database to store all your pitching data directly on your iOS device. This ensures:
 - **Fast performance**: No network delays
 - **Offline operation**: Works without internet
 - **Privacy**: Your data stays on your device
@@ -42,7 +42,7 @@ When you complete sessions, data is accumulated:
 
 ## Automatic Saving
 
-PitchWorks saves automatically:
+Pitchworks saves automatically:
 - After each pitch is recorded
 - When you annotate a pitch
 - When settings change
@@ -52,7 +52,7 @@ PitchWorks saves automatically:
 
 ## Session File Format
 
-When you export a session, PitchWorks creates a `.pitchworks` file containing:
+When you export a session, Pitchworks creates a `.pitchworks` file containing:
 - All session metadata
 - Complete pitch history
 - Pitcher roster
@@ -71,7 +71,7 @@ This file can be:
 
 ### Importing
 1. Open a .pitchworks file
-2. Select "Open in PitchWorks"
+2. Select "Open in Pitchworks"
 3. Data loads into the app
 
 **Note**: Importing may replace current session data.
@@ -128,7 +128,7 @@ Examples:
 
 ## Storage Space
 
-PitchWorks uses minimal storage:
+Pitchworks uses minimal storage:
 - Each pitch record: ~100 bytes
 - 1,000 pitches: ~100 KB
 - Typical season (10,000 pitches): ~1 MB
@@ -141,7 +141,7 @@ You can track tens of thousands of pitches without storage concerns.
 All data stays on your device unless you explicitly export it.
 
 ### No Cloud Sync
-PitchWorks doesn't automatically upload data anywhere.
+Pitchworks doesn't automatically upload data anywhere.
 
 ### No Account Required
 No login, no tracking, no data collection.
@@ -176,4 +176,4 @@ You decide when and how to share your data.
 
 ## Future Considerations
 
-Your exported session files serve as a permanent record. Even if you change devices or PitchWorks updates, your historical data remains accessible through these files.
+Your exported session files serve as a permanent record. Even if you change devices or Pitchworks updates, your historical data remains accessible through these files.

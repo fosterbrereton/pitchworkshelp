@@ -5,7 +5,7 @@
 [00m
 [00m[00m# Settings Reference
 
-This reference describes all settings and options available in PitchWorks.
+This reference describes all settings and options available in Pitchworks.
 
 ## Accessing Settings
 

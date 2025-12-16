@@ -5,7 +5,7 @@
 [00m
 [00m[00m# How to Share Session Data
 
-This guide explains how to export and share your complete session data from PitchWorks.
+This guide explains how to export and share your complete session data from Pitchworks.
 
 ## Session Data vs. PDF Reports
 
@@ -46,7 +46,7 @@ This is a complete backup of your session data.
 Store locally or in iCloud Drive for backup.
 
 ### AirDrop
-Transfer to another iOS device running PitchWorks.
+Transfer to another iOS device running Pitchworks.
 
 ### Email or Messages
 Send to coaches or team members.
@@ -60,7 +60,7 @@ To import a .pitchworks file:
 
 1. Locate the file (in Files app, email, etc.)
 2. Tap the file to open it
-3. Select "Open in PitchWorks"
+3. Select "Open in Pitchworks"
 4. The session data is loaded into the app
 
 **Note:** Importing a session may replace your current session data.

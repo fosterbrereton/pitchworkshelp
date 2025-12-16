@@ -5,7 +5,7 @@
 [00m
 [00m[00m# Pitch Types Reference
 
-This reference describes all pitch types available in PitchWorks.
+This reference describes all pitch types available in Pitchworks.
 
 ## Fastballs
 
@@ -91,7 +91,7 @@ This reference describes all pitch types available in PitchWorks.
 
 ## Pitch Type Statistics
 
-PitchWorks calculates per pitch type:
+Pitchworks calculates per pitch type:
 - **Count**: Times thrown
 - **Min/Max/Avg Speed**: Velocity range
 - **Strike %**: Command of each pitch
