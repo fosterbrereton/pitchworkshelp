@@ -1,9 +1,9 @@
-[00m---
-[00mlayout: default
-[00mtitle: How to Annotate Pitches
-[00m---
-[00m
-[00m[00m# How to Annotate Pitches
+---
+layout: default
+title: How to Annotate Pitches
+---
+
+# How to Annotate Pitches
 
 This guide explains how to record detailed information for each pitch in Pitchworks.
 
@@ -23,12 +23,12 @@ The pitch history table shows visual indicators:
 | **Orange highlight** | Incomplete - needs more information |
 | **Yellow highlight** | First pitch of a new at-bat |
 | **No highlight** | Complete annotation |
-| **Checkmark** | All required fields filled |
-| **Question mark** | Missing information |
+| **Green dot** | Pitcher-favorable outcome |
+| **Red dot** | Batter-favorable outcome |
 
 ## Recording Pitch Location
 
-1. After a pitch is recorded (automatically or manually)
+1. After a pitch is recorded
 2. Tap the appropriate zone in the **strike zone grid**
 3. The pitch entry updates to show the zone selection
 
@@ -39,64 +39,104 @@ The pitch history table shows visual indicators:
 
 ## Recording Pitch Type
 
-1. Tap the pitch entry in the history table
-2. An action sheet appears with pitch types
-3. Select the appropriate pitch:
-   - **Fastball** - 4-seam or 2-seam
-   - **Curveball**
-   - **Changeup**
-   - **Slider**
-   - **Cutter**
-   - **Sinker**
-   - **Splitter**
-   - **Knuckleball**
-   - **Knuckle Curve**
+### Using Quick-Access Buttons
 
-The current selection is shown with a checkmark.
+The main screen shows pitch type buttons based on the active pitcher's arsenal:
+- **4 quick-access buttons** - The top 4 pitches from the pitcher's arsenal
+- **"Other" button** - Opens the full list of all pitch types
+
+Tap a button to assign that pitch type to the selected pitch.
+
+### Available Pitch Types
+
+| Pitch Type | Abbreviation |
+|------------|--------------|
+| 4-Seam Fastball | FB |
+| 2-Seam Fastball | SI |
+| Curveball | CUR |
+| Changeup | CH |
+| Slider | SL |
+| Cutter | CUT |
+| Sinker | SNK |
+| Splitter | SPL |
+| Knuckle Curve | KC |
+| Knuckleball | KN |
+
+### Customizing Quick-Access Buttons
+
+The quick-access buttons reflect the active pitcher's arsenal. To change which pitches appear:
+
+1. Go to Settings
+2. Tap on the pitcher to select them
+3. Tap **"Edit Pitcher"**
+4. Reorder the arsenal (drag to rearrange)
+5. The top 4 pitches become the quick-access buttons
 
 ## Recording Swing Result
 
-After selecting pitch type, another action sheet appears for the result:
+After recording pitch type, select the swing result:
 
-### No Swing
-- **Looking** - Batter didn't swing (called ball or strike based on zone)
-
-### Swings
+### Quick-Access Results
+- **Looking** - Batter didn't swing (ball or strike based on zone)
 - **Swinging** - Swing and miss
 - **Foul** - Foul ball
-
-### Ball in Play
-- **Single** - One-base hit
-- **Double** - Two-base hit
-- **Triple** - Three-base hit
-- **Home Run** - Over the fence
-
-### Outs
-- **Ground Out** - Grounded into an out
-- **Fly Out** - Caught fly ball
-- **Line Out** - Caught line drive
-- **Pop Out** - Caught pop fly
-- **Double Play** - Batter into double play
-- **Sacrifice** - Sacrifice fly or bunt
-
-### Special Results
 - **Hit By Pitch** - Batter hit by the pitch
-- **Error** - Batter reached on error
-- **Fielder's Choice** - Batter out due to fielder's choice
 
-### Additional Events
-- **Wild Pitch** - Pitch got away from catcher
-- **Passed Ball** - Catcher missed the pitch
-- **Balk** - Balk called on pitcher
-- **Bad Call** - Mark a questionable call
-- **Catcher Interference** - Interference by catcher
+### Other Results (via "Other" button)
+
+**Hits:**
+- Single (1B)
+- Double (2B)
+- Triple (3B)
+- Home Run (HR)
+
+**Outs:**
+- Ground Out (GO)
+- Fly Out (FO)
+- Line Out (LO)
+- Pop Out (PO)
+- Force Out (FC)
+- Fielder's Choice (FC)
+- Double Play (DP)
+- Triple Play (TP)
+- Sacrifice Fly (SF)
+- Sacrifice Bunt (SAC)
+
+**Special:**
+- Error (ERR)
+- Wild Pitch (WP)
+- Passed Ball (PB)
+- Catcher's Interference (CI)
+- Dropped Third Strike (D3S)
+- Foul Tip (FT)
+
+## Recording Events
+
+Events are special situations distinct from regular pitch outcomes:
+
+### Intentional Walk (IBB)
+1. Tap a pitch in the history
+2. Select **Intentional Walk** from the event options
+3. The pitch is marked as IBB
+4. Swing is automatically set to "Looking"
+5. Zone is cleared (not applicable)
+
+### Balk (BLK)
+1. Tap a pitch in the history
+2. Select **Balk** from the event options
+3. The pitch is marked as BLK
+
+### Basepath Out (BPO)
+For outs on the basepaths (not from a batted ball):
+1. Tap a pitch in the history
+2. Select **Basepath Out** from the event options
 
 ## Marking New At-Bats
 
 Pitchworks auto-detects new at-bats (8+ second gap), but you can manually mark them:
 
 1. Tap the pitch entry
-2. Toggle the **"At-Bat"** option
+2. Toggle the **"New AB"** option
 
 At-bat markers appear as yellow highlights and help calculate statistics correctly.
 
@@ -122,6 +162,16 @@ This is useful for:
 - Opponent pitches (see [How to Track Opponent Pitches](howto-trash-mode.md))
 - Errant readings
 
+## Marking Bad Calls
+
+To flag a pitch where you disagree with the umpire's call:
+
+1. Tap the pitch entry
+2. Toggle the **"Bad Call"** option
+3. The pitch is flagged for reference
+
+Bad call flags don't affect statistics but help you track questionable calls.
+
 ---
 
-**Tip:** Complete annotations quickly by tapping the zone immediately after a pitch, then tapping the pitch entry to set type and result in one fluid motion!
+**Tip:** Complete annotations quickly by tapping the zone immediately after a pitch, then selecting the pitch type and result in one fluid motion!

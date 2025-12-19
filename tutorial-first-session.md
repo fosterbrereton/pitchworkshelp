@@ -1,9 +1,9 @@
-[00m---
-[00mlayout: default
-[00mtitle: Recording Your First Pitching Session
-[00m---
-[00m
-[00m[00m# Recording Your First Pitching Session
+---
+layout: default
+title: Recording Your First Pitching Session
+---
+
+# Recording Your First Pitching Session
 
 This tutorial walks you through recording a complete pitching session, from setup to finish.
 
@@ -39,25 +39,29 @@ For each pitch, you can record:
 Tap the appropriate zone in the **strike zone grid**. The 9 inner zones represent strikes, the 8 outer zones represent balls.
 
 ### Pitch Type
-Tap the pitch entry in the history table, then select the pitch type:
-- Fastball (4-seam or 2-seam)
-- Curveball
-- Changeup
-- Slider
-- Cutter
-- Sinker
-- Splitter
-- Knuckleball
-- Knuckle Curve
+The main screen shows pitch type buttons based on the active pitcher's arsenal:
+- **4 quick-access buttons** - The top 4 pitches from the pitcher's arsenal
+- **"Other" button** - Opens the full list of pitch types
+
+Available pitch types:
+- 4-Seam Fastball (FB)
+- 2-Seam Fastball (SI)
+- Curveball (CUR)
+- Changeup (CH)
+- Slider (SL)
+- Cutter (CUT)
+- Sinker (SNK)
+- Splitter (SPL)
+- Knuckle Curve (KC)
+- Knuckleball (KN)
 
 ### Swing Result
 After selecting pitch type, choose what happened:
 - **Looking** - Batter didn't swing
 - **Swinging** - Batter swung and missed
 - **Foul** - Foul ball
-- **Hit** - Ball in play (singles, doubles, triples, home runs)
-- **Out** - Ground out, fly out, line out, pop out
-- **Special** - Hit by pitch, wild pitch, passed ball, etc.
+- **Hit By Pitch** - Batter hit by the pitch
+- **Other** - Opens full list including hits, outs, and special results
 
 ## Step 4: Track the Count
 
@@ -74,9 +78,9 @@ The count resets after walks (4 balls), strikeouts (3 strikes), or hits/outs.
 Pitchworks automatically detects new at-bats when there's an 8+ second gap between pitches. However, you can manually mark a new at-bat:
 
 1. Tap a pitch in the history
-2. Toggle the **"At-Bat"** option
+2. Toggle the **"New AB"** option
 
-This helps ensure accurate at-bat statistics.
+At-bat markers appear as yellow highlights and help calculate statistics correctly.
 
 ## Step 6: Switch Pitchers
 
@@ -86,7 +90,7 @@ When a new pitcher comes in:
 2. Double-tap on the new pitcher's name
 3. Return to the main screen
 
-All subsequent pitches will be recorded for the new pitcher.
+All subsequent pitches will be recorded for the new pitcher. The pitch type buttons will update to reflect the new pitcher's arsenal.
 
 ## Step 7: Review Your Session
 

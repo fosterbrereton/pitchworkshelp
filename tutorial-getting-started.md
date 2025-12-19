@@ -1,9 +1,9 @@
-[00m---
-[00mlayout: default
-[00mtitle: Getting Started with Pitchworks
-[00m---
-[00m
-[00m[00m# Getting Started with Pitchworks
+---
+layout: default
+title: Getting Started with Pitchworks
+---
+
+# Getting Started with Pitchworks
 
 This tutorial will walk you through setting up Pitchworks for the first time and familiarizing yourself with the main interface.
 
@@ -21,6 +21,7 @@ The main screen shows:
 - **Count display** - Shows the current ball-strike count
 - **Pitch count** - Running total of pitches in the current appearance
 - **Strike zone grid** - A 17-zone grid for marking pitch locations
+- **Pitch type buttons** - Quick-access buttons based on the active pitcher's arsenal
 - **Pitch history table** - A scrollable list of all recorded pitches
 
 ## Step 2: Access Settings
@@ -39,9 +40,22 @@ In the Settings screen:
 2. Enter the pitcher's name
 3. Tap **Done**
 
-The pitcher is now added to your roster. You can add as many pitchers as you need.
+The pitcher is now added to your roster with a default arsenal of pitch types. You can add as many pitchers as you need.
 
-## Step 4: Select the Active Pitcher
+## Step 4: Edit the Pitcher's Arsenal (Optional)
+
+Each pitcher has an **arsenal** - the list of pitch types they throw. The top 4 pitches in a pitcher's arsenal become the quick-access buttons on the main screen.
+
+To customize a pitcher's arsenal:
+
+1. In Settings, tap on the pitcher to select them
+2. Tap the **"Edit Pitcher"** button
+3. In the Edit Pitcher screen, you'll see the arsenal list
+4. **Press and hold** the drag handle next to a pitch type
+5. Drag to reorder (put the most-used pitches at the top)
+6. Tap **Save** when done
+
+## Step 5: Select the Active Pitcher
 
 To set who is currently pitching:
 
@@ -51,7 +65,7 @@ To set who is currently pitching:
 
 The active pitcher's name appears at the top of the main screen.
 
-## Step 5: Understand the Strike Zone
+## Step 6: Understand the Strike Zone
 
 The strike zone grid has 17 zones:
 - **9 inner zones** (strike zone) - Arranged in a 3x3 grid
@@ -59,7 +73,7 @@ The strike zone grid has 17 zones:
 
 Tap any zone to mark where a pitch landed. The corresponding pitch entry in the history table will update.
 
-## Step 6: Enter a Pitch Speed
+## Step 7: Enter a Pitch Speed
 
 To record a pitch:
 
@@ -69,7 +83,7 @@ To record a pitch:
 
 The pitch is added to your history and ready for annotation.
 
-## Step 7: View Statistics
+## Step 8: View Statistics
 
 Tap the **"i" button** in the top-right corner to view the Statistics screen. This shows:
 - Pitch counts by pitcher

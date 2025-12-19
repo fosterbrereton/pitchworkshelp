@@ -1,9 +1,9 @@
-[00m---
-[00mlayout: default
-[00mtitle: Settings Reference
-[00m---
-[00m
-[00m[00m# Settings Reference
+---
+layout: default
+title: Settings Reference
+---
+
+# Settings Reference
 
 This reference describes all settings and options available in Pitchworks.
 
@@ -15,7 +15,7 @@ Tap the **gear icon** in the top-left corner of the main screen.
 
 ### Session Name
 - **Default:** "session"
-- **Purpose:** Identify your recording session
+- **Purpose:** Identify your recording session (typically the opponent name)
 - **Recommendation:** Use descriptive names like "Game vs Tigers 2024-01-15" or "Practice Bullpen"
 
 ### Last Modified
@@ -26,11 +26,16 @@ Tap the **gear icon** in the top-left corner of the main screen.
 ## Pitcher Management
 
 ### Pitcher List
-Shows all pitchers in the current session.
+Shows all pitchers in the current session. Each entry displays:
+- Pitcher name
+- Drag handle for reordering
+- Checkmark if active pitcher
 
 ### Adding Pitchers
-- Tap **"+"** button
-- Enter name and confirm
+- Tap **"+"** button in the top-right corner
+- Enter name in the dialog
+- Tap Done to confirm
+- New pitcher is added with a default arsenal
 
 ### Selecting Active Pitcher
 - **Double-tap** a pitcher's name
@@ -38,10 +43,29 @@ Shows all pitchers in the current session.
 - Returns to main screen automatically
 
 ### Editing Pitchers
-- Tap **Edit** to enable edit mode
-- Tap name to rename
-- Swipe left to delete
-- Drag to reorder
+
+To edit a pitcher's name or arsenal:
+
+1. **Tap** on a pitcher to select them (row highlights)
+2. Tap the **"Edit Pitcher"** button
+3. The Edit Pitcher screen opens with:
+   - **Name field** at top - tap to edit the pitcher's name
+   - **Arsenal list** below - the pitcher's pitch types in order
+
+#### Editing the Name
+1. Tap the name field
+2. Enter the new name
+3. Tap **Save**
+
+#### Managing the Arsenal
+The arsenal is the list of pitch types a pitcher throws. The order matters - the top 4 pitches become the quick-access buttons on the main screen.
+
+**To reorder:**
+1. Press and hold the drag handle on the right
+2. Drag to the desired position
+3. Release to drop
+
+**Tip:** Put the pitcher's primary pitch first (usually fastball), then order by frequency of use.
 
 ### Deleting Pitchers
 - Swipe left on name and tap Delete
@@ -49,14 +73,15 @@ Shows all pitchers in the current session.
 - Cannot be undone
 
 ### Reordering Pitchers
-- Enter Edit mode
-- Drag using handle on right side
+- Press and hold the drag handle on the right side
+- Drag to the desired position
+- Release to drop
 - Useful for organizing by rotation order
 
 ## Minimum Speed Setting
 
 ### Purpose
-Filter out pitches below a certain speed threshold when entering data.
+Filter out pitches below a certain speed threshold. Pitches below this speed are automatically marked as trash.
 
 ### Default Value
 42 MPH
@@ -113,7 +138,8 @@ Useful for:
 ### Before Each Session
 1. Name your session descriptively
 2. Add or verify pitchers
-3. Set appropriate minimum speed
+3. Edit each pitcher's arsenal to match their actual repertoire
+4. Set appropriate minimum speed
 
 ### After Each Session
 1. Review statistics
@@ -131,7 +157,7 @@ Useful for:
 ## Troubleshooting Settings
 
 ### Pitcher List Not Saving
-- Ensure you tap Done after editing
+- Ensure you tap Save after editing
 - Force close and reopen app
 - Check device storage isn't full
 
