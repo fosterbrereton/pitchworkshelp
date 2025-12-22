@@ -31,12 +31,20 @@ The active pitcher's name appears at the top of the main screen. All recorded pi
 
 ## Editing a Pitcher
 
-Each pitcher has a name and an **arsenal** - the list of pitch types they throw. To edit either:
+Each pitcher has several attributes you can customize:
+- **Name** - the pitcher's name
+- **Team** - the team they play for (optional)
+- **Handedness** - which hand they throw with (Left, Right, or Unknown)
+- **Arsenal** - the list of pitch types they throw
+
+To edit a pitcher:
 
 1. In Settings, tap on the pitcher you want to edit to select them
 2. Tap the **"Edit Pitcher"** button
 3. The Edit Pitcher screen appears with:
    - **Name field** at the top - tap to change the pitcher's name
+   - **Team field** - enter the pitcher's team (optional)
+   - **Throws selector** - choose Left, Right, or Unknown for handedness
    - **Arsenal list** below - shows the pitcher's pitch types in order
 
 ### Editing the Pitcher's Name
@@ -46,6 +54,14 @@ Each pitcher has a name and an **arsenal** - the list of pitch types they throw.
 3. Tap **Save** to confirm
 
 Note: Renaming a pitcher updates all existing pitch records for that pitcher.
+
+### Setting Team and Handedness
+
+1. Tap the team field to enter the pitcher's team name
+2. Use the "Throws" selector to set whether the pitcher throws left-handed, right-handed, or unknown
+3. Tap **Save** to confirm
+
+These fields are optional and help you organize your pitcher roster.
 
 ### Managing the Arsenal
 
@@ -109,8 +125,9 @@ This means different pitchers can have different quick-access buttons based on t
 
 Before a game:
 1. Add all pitchers you expect to use
-2. Arrange them in rotation order
-3. Edit each pitcher's arsenal to match their actual pitch repertoire
+2. Set each pitcher's team and handedness
+3. Arrange them in rotation order
+4. Edit each pitcher's arsenal to match their actual pitch repertoire
 
 ### Arsenal Best Practices
 
